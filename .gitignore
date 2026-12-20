@@ -1,0 +1,11 @@
+﻿__pycache__/
+.pytest_cache/
+.venv/
+node_modules/
+dist/
+*.pyc
+backend/chatbot.db-journal
+datasets/external/
+
+# Runtime data
+data/
